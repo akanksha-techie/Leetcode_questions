@@ -40,6 +40,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1672-richest-customer-wealth](https://github.com/akanksha-techie/Leetcode_questions/tree/master/1672-richest-customer-wealth) |
 | [1732-find-the-highest-altitude](https://github.com/akanksha-techie/Leetcode_questions/tree/master/1732-find-the-highest-altitude) |
 | [1752-check-if-array-is-sorted-and-rotated](https://github.com/akanksha-techie/Leetcode_questions/tree/master/1752-check-if-array-is-sorted-and-rotated) |
+| [1961-check-if-string-is-a-prefix-of-array](https://github.com/akanksha-techie/Leetcode_questions/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [1979-find-greatest-common-divisor-of-array](https://github.com/akanksha-techie/Leetcode_questions/tree/master/1979-find-greatest-common-divisor-of-array) |
 | [1991-find-the-middle-index-in-array](https://github.com/akanksha-techie/Leetcode_questions/tree/master/1991-find-the-middle-index-in-array) |
 | [1992-find-all-groups-of-farmland](https://github.com/akanksha-techie/Leetcode_questions/tree/master/1992-find-all-groups-of-farmland) |
@@ -100,6 +101,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0977-squares-of-a-sorted-array](https://github.com/akanksha-techie/Leetcode_questions/tree/master/0977-squares-of-a-sorted-array) |
 | [1089-duplicate-zeros](https://github.com/akanksha-techie/Leetcode_questions/tree/master/1089-duplicate-zeros) |
 | [1721-swapping-nodes-in-a-linked-list](https://github.com/akanksha-techie/Leetcode_questions/tree/master/1721-swapping-nodes-in-a-linked-list) |
+| [1961-check-if-string-is-a-prefix-of-array](https://github.com/akanksha-techie/Leetcode_questions/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [3884-first-matching-character-from-both-ends](https://github.com/akanksha-techie/Leetcode_questions/tree/master/3884-first-matching-character-from-both-ends) |
 | [3983-subsequence-after-one-replacement](https://github.com/akanksha-techie/Leetcode_questions/tree/master/3983-subsequence-after-one-replacement) |
 ## Matrix
@@ -144,6 +146,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1678-goal-parser-interpretation](https://github.com/akanksha-techie/Leetcode_questions/tree/master/1678-goal-parser-interpretation) |
 | [1832-check-if-the-sentence-is-pangram](https://github.com/akanksha-techie/Leetcode_questions/tree/master/1832-check-if-the-sentence-is-pangram) |
 | [1844-replace-all-digits-with-characters](https://github.com/akanksha-techie/Leetcode_questions/tree/master/1844-replace-all-digits-with-characters) |
+| [1961-check-if-string-is-a-prefix-of-array](https://github.com/akanksha-techie/Leetcode_questions/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/akanksha-techie/Leetcode_questions/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 | [3498-reverse-degree-of-a-string](https://github.com/akanksha-techie/Leetcode_questions/tree/master/3498-reverse-degree-of-a-string) |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/akanksha-techie/Leetcode_questions/tree/master/3561-resulting-string-after-adjacent-removals) |
