@@ -315,6 +315,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0069-sqrtx](https://github.com/akanksha-techie/Leetcode_questions/tree/master/0069-sqrtx) |
 | [0268-missing-number](https://github.com/akanksha-techie/Leetcode_questions/tree/master/0268-missing-number) |
+| [0278-first-bad-version](https://github.com/akanksha-techie/Leetcode_questions/tree/master/0278-first-bad-version) |
 | [0349-intersection-of-two-arrays](https://github.com/akanksha-techie/Leetcode_questions/tree/master/0349-intersection-of-two-arrays) |
 | [0350-intersection-of-two-arrays-ii](https://github.com/akanksha-techie/Leetcode_questions/tree/master/0350-intersection-of-two-arrays-ii) |
 | [2089-find-target-indices-after-sorting-array](https://github.com/akanksha-techie/Leetcode_questions/tree/master/2089-find-target-indices-after-sorting-array) |
@@ -379,4 +380,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0069-sqrtx](https://github.com/akanksha-techie/Leetcode_questions/tree/master/0069-sqrtx) |
+## Interactive
+|  |
+| ------- |
+| [0278-first-bad-version](https://github.com/akanksha-techie/Leetcode_questions/tree/master/0278-first-bad-version) |
 <!---LeetCode Topics End-->
